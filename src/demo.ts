@@ -1,0 +1,1 @@
+export const DEMO_INPUT = {"type": "banking", "durationDays": 180, "banking": true, "property": false, "health": false, "legal": true, "business": false, "notarized": true, "witnesses": true, "revocationClause": false, "reportingDuty": false, "spendingLimit": true, "expiryDateSet": true};
